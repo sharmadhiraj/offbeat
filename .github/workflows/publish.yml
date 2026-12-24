@@ -17,8 +17,15 @@ jobs:
       GH_REPO: ${{ github.repository }}
     steps:
       - uses: actions/checkout@v7
-      - name: Checksums
-        run: cd upload/dist && sha256sum -c SHA256SUMS
+      - name: Join the APK parts and check them
+        run: |
+          cd upload/dist
+          for first in *.part-aa; do
+            apk="${first%.part-aa}"
+            cat "$apk".part-* > "$apk"
+            rm "$apk".part-*
+          done
+          sha256sum -c SHA256SUMS
       - name: Publish
         run: |
           name="${GITHUB_REF_NAME#upload-}"
