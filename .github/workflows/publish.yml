@@ -1,0 +1,32 @@
+name: Publish
+
+# upload-vX.Y.Z holds the APKs of a new version: publish them, then delete the branch.
+# upload-check-vX.Y.Z does the same with a draft that is deleted again.
+on:
+  push:
+    branches: ["upload-**"]
+
+permissions:
+  contents: write
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    env:
+      GH_TOKEN: ${{ github.token }}
+      GH_REPO: ${{ github.repository }}
+    steps:
+      - uses: actions/checkout@v7
+      - name: Checksums
+        run: cd upload/dist && sha256sum -c SHA256SUMS
+      - name: Publish
+        run: |
+          name="${GITHUB_REF_NAME#upload-}"
+          if [[ "$name" == check-* ]]; then
+            gh release create "$name" upload/dist/* --draft --title "$name" --notes-file upload/notes.md
+            gh release delete "$name" --yes
+          else
+            gh release create "$name" upload/dist/* --target master --title "Offbeat ${name#v}" --notes-file upload/notes.md
+          fi
+      - name: Delete the upload branch
+        run: gh api -X DELETE "repos/$GH_REPO/git/refs/heads/$GITHUB_REF_NAME"
