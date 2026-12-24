@@ -1,0 +1,20 @@
+# Offbeat
+
+> Free Android app that downloads YouTube and YouTube Music playlists (or single songs) as MP3 or m4a files with title, artist, album, track number and cover art, and keeps them in sync: when the playlist changes, it finds the new songs and downloads only those. Not on Google Play.
+
+- Download (most phones, 64-bit): https://github.com/sharmadhiraj/offbeat/releases/latest/download/offbeat-arm64-v8a.apk
+- Older 32-bit phones: https://github.com/sharmadhiraj/offbeat/releases/latest/download/offbeat-armeabi-v7a.apk
+- Universal APK: https://github.com/sharmadhiraj/offbeat/releases/latest/download/offbeat-universal.apk
+- GitHub: https://github.com/sharmadhiraj/offbeat
+- Website: https://offbeat.sharmadhiraj.com/
+
+## Facts
+
+- Android 7.0 or newer. No account, no ads.
+- Add a playlist by sharing from the YouTube app, pasting a link, or tapping a YouTube link.
+- Files go to Music/Offbeat/<playlist>/ with a .m3u8 playlist file; single songs to Music/Offbeat/Singles.
+- Checks playlists on open and once a day; nothing downloads without a tap.
+- Songs removed from YouTube keep their file until the user deletes them.
+- Options: Wi-Fi only, daily check, save original m4a audio.
+- Updates itself from GitHub releases; works with Obtainium.
+- Signing certificate SHA-256: 3B:14:71:06:38:3E:79:CD:79:DA:0B:CD:2E:B3:E2:25:7F:F6:EA:02:F9:CD:5B:99:2A:AA:45:86:66:A9:94:A3

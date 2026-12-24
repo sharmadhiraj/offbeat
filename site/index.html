@@ -1,0 +1,247 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Offbeat: YouTube Playlist to MP3 on Android, Always in Sync</title>
+<meta name="description" content="Download a whole YouTube playlist as MP3 on Android. Offbeat saves every song with tags and cover art, and keeps the playlist in sync as it changes. Free, no account.">
+<link rel="canonical" href="https://offbeat.sharmadhiraj.com/">
+<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
+<meta name="theme-color" content="#5A3FCF">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="icon" href="/img/icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Offbeat">
+<meta property="og:title" content="Offbeat: your YouTube playlists as MP3s, always in sync">
+<meta property="og:description" content="Save a whole YouTube playlist as MP3 on your Android phone, with tags and cover art. When the playlist changes, Offbeat downloads only what is new.">
+<meta property="og:url" content="https://offbeat.sharmadhiraj.com/">
+<meta property="og:image" content="https://offbeat.sharmadhiraj.com/img/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Offbeat app showing playlists being saved as MP3 files">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="alternate" type="text/plain" href="/llms.txt" title="Offbeat for AI assistants">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "SoftwareApplication",
+      "name": "Offbeat",
+      "description": "Android app that saves YouTube playlists and songs as MP3 or m4a files with tags and cover art, and keeps them in sync when the playlist changes.",
+      "operatingSystem": "Android 7.0 or newer",
+      "applicationCategory": "MultimediaApplication",
+      "url": "https://offbeat.sharmadhiraj.com/",
+      "downloadUrl": "https://github.com/sharmadhiraj/offbeat/releases/latest/download/offbeat-arm64-v8a.apk",
+      "image": "https://offbeat.sharmadhiraj.com/img/icon-512.png",
+      "screenshot": "https://offbeat.sharmadhiraj.com/img/shot-1.webp",
+      "license": "https://www.gnu.org/licenses/gpl-3.0.html",
+      "isAccessibleForFree": true,
+      "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}
+    },
+    {
+      "@type": "VideoObject",
+      "name": "Offbeat: download YouTube playlists as MP3 on Android",
+      "description": "A 35 second demo: add a YouTube playlist, download every song as MP3, and keep it in sync.",
+      "thumbnailUrl": "https://offbeat.sharmadhiraj.com/video/poster.jpg",
+      "contentUrl": "https://offbeat.sharmadhiraj.com/video/offbeat-demo.mp4",
+      "uploadDate": "2026-12-21",
+      "duration": "PT35S"
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {"@type": "Question", "name": "How do I download a YouTube playlist as MP3 on Android?", "acceptedAnswer": {"@type": "Answer", "text": "Install Offbeat, copy the playlist link from YouTube (or tap Share and pick Offbeat), then tap Download. Every song is saved as an MP3 in Music/Offbeat/<playlist> with title, artist, album, track number and cover art."}},
+        {"@type": "Question", "name": "What happens when the playlist changes?", "acceptedAnswer": {"@type": "Answer", "text": "Offbeat checks your playlists when you open it and once a day. It tells you about new songs and downloads only those when you tap. Songs removed from YouTube keep their file until you delete them."}},
+        {"@type": "Question", "name": "Is Offbeat free?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Offbeat is free. There is no account and no sign-in."}},
+        {"@type": "Question", "name": "Why does Android warn me when I install it?", "acceptedAnswer": {"@type": "Answer", "text": "Offbeat is not on Google Play, so Android asks before installing an app from your browser. Every APK is signed. You can check the signing certificate and checksums listed on this page."}},
+        {"@type": "Question", "name": "How do I update Offbeat?", "acceptedAnswer": {"@type": "Answer", "text": "Offbeat checks for updates itself and installs them with one tap. You can also open the menu and tap Check for updates, or follow the GitHub releases with Obtainium."}},
+        {"@type": "Question", "name": "Where are the songs saved?", "acceptedAnswer": {"@type": "Answer", "text": "In Music/Offbeat on your phone, one folder per playlist, plus a playlist file (.m3u8) that any music player can open. Single songs go to Music/Offbeat/Singles."}}
+      ]
+    }
+  ]
+}
+</script>
+<style>
+:root{--brand:#5A3FCF;--brand2:#3D1FB0;--hi:#6E4FF0;--bg:#fbfaff;--card:#ffffff;--ink:#17142b;--muted:#5d5878;--line:#e6e1fb;--soft:#f1edff;--ok:#1f8a5b}
+@media (prefers-color-scheme:dark){:root{--bg:#0f0d1a;--card:#191528;--ink:#f2effc;--muted:#aaa3c7;--line:#2c2645;--soft:#211b38;--ok:#5fd39a}}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;-webkit-font-smoothing:antialiased}
+a{color:var(--brand)}
+@media (prefers-color-scheme:dark){a{color:#b3a3ff}}
+.wrap{max-width:1080px;margin:0 auto;padding:0 20px}
+header.top{display:flex;align-items:center;justify-content:space-between;padding:18px 0}
+.brand{display:flex;align-items:center;gap:10px;font-weight:800;font-size:20px;color:var(--ink);text-decoration:none}
+.brand img{width:34px;height:34px;border-radius:9px}
+nav a{color:var(--muted);text-decoration:none;margin-left:18px;font-size:15px}
+nav a:hover{color:var(--ink)}
+.hero{display:grid;grid-template-columns:1.1fr .9fr;gap:40px;align-items:center;padding:36px 0 56px}
+.hero h1{font-size:clamp(34px,5.4vw,56px);line-height:1.07;letter-spacing:-.025em;margin:0 0 18px;text-wrap:balance}
+.hero h1 em{font-style:normal;background:linear-gradient(90deg,var(--hi),#b35cff);-webkit-background-clip:text;background-clip:text;color:transparent}
+.lede{font-size:19px;color:var(--muted);margin:0 0 28px;max-width:34em}
+.cta{display:flex;flex-wrap:wrap;gap:12px;align-items:center}
+.btn{display:inline-flex;align-items:center;gap:10px;background:linear-gradient(135deg,var(--hi),var(--brand2));color:#fff!important;text-decoration:none;font-weight:700;padding:15px 26px;border-radius:999px;box-shadow:0 10px 30px -10px #5a3fcf99;transition:transform .15s}
+.btn:hover{transform:translateY(-2px)}
+.btn svg{width:20px;height:20px}
+.ghost{color:var(--ink)!important;text-decoration:none;font-weight:600;padding:14px 20px;border:1px solid var(--line);border-radius:999px}
+.fine{font-size:14px;color:var(--muted);margin-top:14px}
+.fine a{color:var(--muted)}
+.phone{justify-self:center;width:min(300px,80vw);aspect-ratio:540/1100;border-radius:34px;overflow:hidden;box-shadow:0 40px 80px -30px #3d1fb088,0 0 0 1px var(--line);background:var(--brand)}
+.phone img{width:100%;height:100%;object-fit:cover;object-position:top;display:block}
+section{padding:56px 0;border-top:1px solid var(--line)}
+h2{font-size:clamp(26px,3.6vw,36px);letter-spacing:-.02em;line-height:1.15;margin:0 0 10px;text-wrap:balance}
+.sub{color:var(--muted);margin:0 0 32px;max-width:40em}
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;counter-reset:s}
+.step,.feat{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:22px}
+.step:before{counter-increment:s;content:counter(s);display:grid;place-items:center;width:34px;height:34px;border-radius:50%;background:var(--soft);color:var(--brand);font-weight:800;margin-bottom:12px}
+@media (prefers-color-scheme:dark){.step:before{color:#b3a3ff}}
+.step h3,.feat h3{margin:0 0 6px;font-size:18px}
+.step p,.feat p{margin:0;color:var(--muted);font-size:15.5px}
+.shots{display:flex;gap:16px;overflow-x:auto;scroll-snap-type:x mandatory;padding:4px 2px 18px;scrollbar-width:thin}
+.shots img{flex:0 0 auto;width:min(250px,62vw);height:auto;aspect-ratio:9/16;border-radius:18px;scroll-snap-align:start;border:1px solid var(--line)}
+.feats{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.feat .ic{font-size:24px;margin-bottom:8px}
+.install ol{margin:0;padding-left:22px}
+.install li{margin:0 0 10px}
+.cols{display:grid;grid-template-columns:1fr 1fr;gap:28px}
+.box{background:var(--soft);border-radius:20px;padding:22px}
+.box h3{margin:0 0 8px}
+code,.mono{font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:13px;word-break:break-all}
+details{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:16px 20px;margin-bottom:12px}
+summary{cursor:pointer;font-weight:700;list-style:none}
+summary::-webkit-details-marker{display:none}
+summary:after{content:"+";float:right;color:var(--muted);font-weight:400}
+details[open] summary:after{content:"–"}
+details p{margin:10px 0 0;color:var(--muted)}
+.final{text-align:center;padding:72px 0}
+.final .cta{justify-content:center}
+footer{border-top:1px solid var(--line);padding:28px 0 40px;color:var(--muted);font-size:14px}
+footer .wrap{display:flex;flex-wrap:wrap;gap:10px 22px;justify-content:space-between}
+footer a{color:var(--muted)}
+@media (max-width:820px){.hero{grid-template-columns:1fr;padding-top:12px}.phone{display:none}.steps,.feats,.cols{grid-template-columns:1fr}nav a:not(.keep){display:none}}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header class="top">
+    <a class="brand" href="/"><img src="/img/icon-192.png" alt="" width="34" height="34">Offbeat</a>
+    <nav><a href="#how">How it works</a><a href="#features">Features</a><a href="#faq">FAQ</a><a class="keep" href="https://github.com/sharmadhiraj/offbeat">GitHub</a></nav>
+  </header>
+
+  <main>
+    <div class="hero">
+      <div>
+        <h1>Your YouTube playlists as <em>MP3s</em>, always in sync</h1>
+        <p class="lede">Download a whole YouTube playlist to your Android phone in one tap. Every song is saved with its title, artist and cover art, and when the playlist changes, Offbeat gets only what is new.</p>
+        <div class="cta">
+          <a class="btn" href="/download/">
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M5 20h14v-2H5v2zM19 9h-4V3H9v6H5l7 7 7-7z"/></svg>
+            Download for Android
+          </a>
+          <a class="ghost" href="#install">How to install</a>
+        </div>
+        <p class="fine">Free · Android 7.0 or newer · No account. Older phone? Get the <a href="/download/32-bit/">32-bit</a> or <a href="/download/universal/">universal</a> APK, or add it to <a href="obtainium://add/https://github.com/sharmadhiraj/offbeat">Obtainium</a>.</p>
+      </div>
+      <div class="phone"><img src="/img/hero.webp" alt="Offbeat home screen with playlists downloading, synced and with new songs" width="540" height="1100" fetchpriority="high"></div>
+    </div>
+
+    <section id="how">
+      <h2>How to download a YouTube playlist as MP3 on Android</h2>
+      <p class="sub">Three steps, then Offbeat keeps the playlist up to date for you.</p>
+      <div class="steps">
+        <div class="step"><h3>Share or paste a link</h3><p>In YouTube or YouTube Music tap Share and pick Offbeat, or paste a playlist or song link into the app.</p></div>
+        <div class="step"><h3>Tap Download</h3><p>Songs download two at a time with the time left shown. Stop whenever you like; it picks up where it left off.</p></div>
+        <div class="step"><h3>Stay in sync</h3><p>Offbeat checks your playlists daily and tells you about new songs. One tap downloads only those.</p></div>
+      </div>
+    </section>
+
+    <section id="video" aria-label="Demo video">
+      <h2>See it in 35 seconds</h2>
+      <p class="sub">Add a playlist, download it, and see how Offbeat keeps it in sync.</p>
+      <video controls playsinline preload="none" poster="/video/poster.jpg" width="1920" height="1080" style="width:100%;height:auto;border-radius:20px;border:1px solid var(--line);background:#0f0d1a">
+        <source src="/video/offbeat-demo.mp4" type="video/mp4">
+      </video>
+    </section>
+
+    <section aria-label="Screenshots">
+      <div class="shots">
+        <img src="/img/shot-1.webp" alt="Playlists with download progress, time left and speed" width="540" height="960" loading="lazy">
+        <img src="/img/shot-2.webp" alt="A playlist downloading, with progress for each song" width="540" height="960" loading="lazy">
+        <img src="/img/shot-3.webp" alt="Song list showing downloaded, new, failed and unavailable songs" width="540" height="960" loading="lazy">
+        <img src="/img/shot-4.webp" alt="Adding a playlist by pasting a YouTube link" width="540" height="960" loading="lazy">
+        <img src="/img/shot-5.webp" alt="Options: daily check, Wi-Fi only, original audio" width="540" height="960" loading="lazy">
+        <img src="/img/shot-6.webp" alt="Offbeat in light mode" width="540" height="960" loading="lazy">
+      </div>
+    </section>
+
+    <section id="features">
+      <h2>Made for keeping playlists, not just grabbing songs</h2>
+      <p class="sub">Offbeat does one job well: your playlists, on your phone, as plain audio files.</p>
+      <div class="feats">
+        <div class="feat"><div class="ic">🎵</div><h3>Whole playlists</h3><p>Any public YouTube or YouTube Music playlist, or a single song.</p></div>
+        <div class="feat"><div class="ic">🔄</div><h3>Syncs when it changes</h3><p>New songs are found automatically. Nothing downloads until you tap.</p></div>
+        <div class="feat"><div class="ic">🏷️</div><h3>Tagged and ordered</h3><p>Title, artist, album, track number and cover art in every file.</p></div>
+        <div class="feat"><div class="ic">📂</div><h3>Works with any player</h3><p>Plain MP3 files in Music/Offbeat, plus a playlist file in the right order.</p></div>
+        <div class="feat"><div class="ic">🛟</div><h3>Nothing gets lost</h3><p>Songs removed from YouTube keep their file until you delete them.</p></div>
+        <div class="feat"><div class="ic">⚙️</div><h3>Your choice</h3><p>Wi-Fi only, a daily check, and original m4a audio for faster saving.</p></div>
+      </div>
+    </section>
+
+    <section id="install" class="install">
+      <h2>Install in a minute</h2>
+      <p class="sub">Offbeat is not on Google Play, so you install the APK yourself. After that it updates itself.</p>
+      <div class="cols">
+        <ol>
+          <li>Tap <a href="/download/">Download for Android</a> on your phone, or open <strong>offbeat.sharmadhiraj.com/download</strong>.</li>
+          <li>Open the downloaded file. If Android asks, allow your browser to install apps.</li>
+          <li>Tap Install. If Play Protect asks to scan it, let it, then install.</li>
+          <li>Open Offbeat and share a playlist to it from YouTube.</li>
+        </ol>
+        <div class="box" id="verify">
+          <h3>Check it is the real Offbeat</h3>
+          <p class="fine" style="margin-top:0">Every APK is signed with this certificate (SHA-256):</p>
+          <p class="mono">3B:14:71:06:38:3E:79:CD:79:DA:0B:CD:2E:B3:E2:25:7F:F6:EA:02:F9:CD:5B:99:2A:AA:45:86:66:A9:94:A3</p>
+          <p class="fine">Checksums of each file are in <a href="https://github.com/sharmadhiraj/offbeat/releases/latest/download/SHA256SUMS">SHA256SUMS</a>. Prefer updates through an app store? <a href="obtainium://add/https://github.com/sharmadhiraj/offbeat">Add Offbeat to Obtainium</a> (or paste the GitHub link into <a href="https://github.com/ImranR98/Obtainium">Obtainium</a>).</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="faq">
+      <h2>Questions</h2>
+      <details><summary>Is Offbeat free?</summary><p>Yes. It is free, with no account and no sign-in.</p></details>
+      <details><summary>What happens when the playlist changes?</summary><p>Offbeat checks your playlists when you open it and once a day, and tells you about new songs. It downloads only those, and only when you tap. Songs removed from YouTube keep their file until you delete them.</p></details>
+      <details><summary>Where are the songs saved?</summary><p>In Music/Offbeat on your phone, one folder per playlist, with a .m3u8 playlist file any music player can open. Single songs go to Music/Offbeat/Singles.</p></details>
+      <details><summary>Why does Android warn me when I install it?</summary><p>Android asks before installing any app that does not come from Google Play. You can check the certificate above to be sure the file is the real Offbeat.</p></details>
+      <details><summary>How do I update it?</summary><p>Offbeat checks for updates and installs them with one tap. You can also tap Check for updates in the menu. Major updates are required, so downloads keep working.</p></details>
+      <details><summary>Does it work with YouTube Music links?</summary><p>Yes. Playlist and song links from YouTube, YouTube Music, youtu.be and Shorts all work. Private playlists do not.</p></details>
+      <details><summary>Is there an iPhone version?</summary><p>No. Offbeat is Android only.</p></details>
+      <details><summary>Can I download anything with it?</summary><p>Only download content you have the right to save, such as your own uploads or music under a free licence.</p></details>
+    </section>
+
+    <section id="privacy">
+      <h2>Privacy</h2>
+      <p class="sub" style="margin-bottom:12px">No account, no ads, no trackers. Downloads go straight from YouTube to your phone. Offbeat sends only:</p>
+      <ul style="color:var(--muted);margin:0;padding-left:22px">
+        <li>Once a day: the app version and counts of app opens, playlists added and songs saved. Nothing that identifies you, your phone or what you save.</li>
+        <li>After a download run, if Share anonymous reports is on: how many songs worked and failed, by error type.</li>
+        <li>A request for the download settings, so a YouTube change can be fixed without an app update.</li>
+      </ul>
+    </section>
+
+    <div class="final">
+      <h2>Your playlists, offline, in sync</h2>
+      <p class="sub" style="margin:0 auto 26px">Get Offbeat for Android. It takes a minute.</p>
+      <div class="cta"><a class="btn" href="/download/">Download for Android</a></div>
+    </div>
+  </main>
+</div>
+<footer>
+  <div class="wrap">
+    <span>Not affiliated with YouTube or Google.</span>
+    <span><a href="https://github.com/sharmadhiraj/offbeat">GitHub</a> · <a href="https://github.com/sharmadhiraj/offbeat/releases">Releases</a> · <a href="https://github.com/sharmadhiraj/offbeat/blob/master/CHANGELOG.md">Changelog</a> · <a href="https://github.com/sharmadhiraj/offbeat/blob/master/LICENSE">GPL-3.0</a></span>
+  </div>
+</footer>
+</body>
+</html>
