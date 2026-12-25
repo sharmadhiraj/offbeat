@@ -1,35 +1,36 @@
 # Offbeat
 
-Your YouTube playlists as MP3s, always in sync.
+**Your YouTube playlists as MP3s, always in sync.** A free Android app that saves a whole YouTube or YouTube Music
+playlist as MP3. When the playlist changes, it gets only the new songs.
 
-[Download for Android](https://offbeat.sharmadhiraj.com/download/) · [Website](https://offbeat.sharmadhiraj.com)
+### [Download for Android](https://offbeat.sharmadhiraj.com/download/)
 
-![Offbeat](images/feature_graphic.png)
+Free, no account, no ads. Android 7 or newer. [offbeat.sharmadhiraj.com](https://offbeat.sharmadhiraj.com/)
 
-Add a YouTube playlist (or a single song) and Offbeat saves it as audio files in `Music/Offbeat/<playlist>/`, with
-title, artist, album, track number and cover art, plus a playlist file any music app can open. When the playlist
-changes on YouTube, Offbeat tells you and downloads only what is new.
+![A YouTube playlist on one side and the same songs saved on the phone on the other](images/banner.png)
 
-## Features
+## How it works
 
-- Add by pasting a link, sharing from YouTube or a browser, or tapping a YouTube link.
-- One tap to download a playlist, or all of them. Stop any time; it picks up where it left off.
-- Checks for new songs when you open the app and once a day, and only downloads when you tap.
-- Songs removed from YouTube keep their file until you choose to delete them.
-- Each song's state, and why one failed, with a retry per song.
-- Time left and speed while downloading.
-- Options: Wi-Fi only, original audio (m4a, faster), daily check, anonymous reports.
+1. **Share a playlist** from YouTube to Offbeat, or paste a link.
+2. **Tap Download.** Every song is saved as an MP3 with its title, artist and cover art.
+3. **Stay in sync.** Offbeat checks daily and tells you when there are new songs.
 
-## Download
+Songs are plain files in `Music/Offbeat`, so any music player can open them. A song removed from YouTube stays on your
+phone, and nothing downloads until you tap.
 
-Get the APK at [offbeat.sharmadhiraj.com/download](https://offbeat.sharmadhiraj.com/download/) or from the
-[latest release](https://github.com/sharmadhiraj/offbeat/releases/latest). The app updates itself (menu, Check for
-updates), and works with [Obtainium](https://github.com/ImranR98/Obtainium). Not on Google Play.
+## Install and update
 
-## Notes
+Open the downloaded file and tap Install. If Android asks, allow your browser to install apps: Offbeat is not on Google
+Play. After that it updates itself, or through [Obtainium](https://github.com/ImranR98/Obtainium). Older phones and
+checksums are on the [releases page](https://github.com/sharmadhiraj/offbeat/releases/latest).
 
-Only download content you have the right to save. This project is not affiliated with YouTube or Google.
+## Good to know
 
-## License
+Only download what you have the right to save. Offbeat is not affiliated with YouTube or Google.
 
-GPL-3.0, see [LICENSE](LICENSE). It is required by youtubedl-android, which is GPL-3.0.
+Licence: [GPL-3.0](LICENSE).
+
+---
+
+Built by [Dhiraj Sharma](https://sharmadhiraj.com/), a mobile developer now exploring AI. Let's connect on
+[LinkedIn](https://www.linkedin.com/in/dhiraj-sharma-84b7ba138/).
