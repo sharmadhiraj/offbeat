@@ -2,6 +2,13 @@
 
 Each `## <version>` section is the release notes the app shows in its update dialog, so keep it short and for people.
 
+## 1.0.1
+
+- Songs removed from YouTube stay in the list, marked removed, until you delete them.
+- A song you tap just as a download run ends now starts by itself.
+- A playlist you remove while it is being checked no longer comes back.
+- Links to videos that are gone say so, instead of "Something went wrong".
+
 ## 1.0.0
 
 First release.
