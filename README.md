@@ -32,5 +32,5 @@ Licence: [GPL-3.0](LICENSE).
 
 ---
 
-Built by [Dhiraj Sharma](https://sharmadhiraj.com/), a mobile developer now exploring AI. Let's connect on
+Built by [Dhiraj Sharma](https://sharmadhiraj.com/), a software engineer building mobile apps, APIs and AI agents. Let's connect on
 [LinkedIn](https://www.linkedin.com/in/dhiraj-sharma-84b7ba138/).
