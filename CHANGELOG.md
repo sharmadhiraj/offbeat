@@ -2,6 +2,12 @@
 
 Each `## <version>` section is the release notes the app shows in its update dialog, so keep it short and for people.
 
+## 1.1.0
+
+- Send feedback from the menu: tell us what should be better. It is anonymous.
+- Share Offbeat from the menu.
+- The app version is shown at the bottom of the menu.
+
 ## 1.0.1
 
 - Songs removed from YouTube stay in the list, marked removed, until you delete them.
